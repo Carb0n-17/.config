@@ -1,8 +1,15 @@
+autostart/
 Code/
 dconf/
 godot/
 gtk-3.0/
+JetBrains/
 mozilla/
 pulse/
 qtvirtualkeyboard/
 session/
+vlc/
+baloofileinformationrc
+mimeapps.list
+QtProject.conf
+trashrc
