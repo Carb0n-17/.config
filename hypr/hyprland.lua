@@ -40,6 +40,7 @@ local terminal    = "kitty"
 local fileManager = "dolphin"
 local menu        = "hyprlauncher"
 local polkit      = "/usr/lib/hyprpolkitagent/hyprpolkitagent"
+local jb          = "~/.local/bin/jetbrains-toolbox"
 
 
 -------------------
@@ -320,6 +321,7 @@ hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = tr
 -- Custom keybindings
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd("code"))
 hl.bind(mainMod .. " + F",      hl.dsp.exec_cmd("firefox"))
+hl.bind(mainMod .. " + Z",      hl.dsp.exec_cmd(jb))
 
 
 --------------------------------
